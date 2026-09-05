@@ -1,0 +1,16 @@
+{
+  "name": "elsewhere",
+  "version": "0.2.0",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=@elsewhere/web",
+    "build": "npm run build --workspace=@elsewhere/web",
+    "start": "npm run start --workspace=@elsewhere/web",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,3 @@
+-- The web app includes a credential-free demo World in `lib/demo-data.ts`.
+-- Connected local accounts receive a profile from `handle_new_user()` and can
+-- create their own cities through the onboarding/API flow.
