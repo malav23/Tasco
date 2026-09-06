@@ -5,8 +5,11 @@
   "workspaces": ["apps/*", "packages/*"],
   "scripts": {
     "dev": "npm run dev --workspace=@elsewhere/web",
-    "build": "npm run build --workspace=@elsewhere/web",
+    "dev:landing": "npm run dev --workspace=@elsewhere/landing",
+    "build": "npm run build --workspaces --if-present",
+    "build:landing": "npm run build --workspace=@elsewhere/landing",
     "start": "npm run start --workspace=@elsewhere/web",
+    "start:landing": "npm run start --workspace=@elsewhere/landing",
     "lint": "npm run lint --workspaces --if-present",
     "typecheck": "npm run typecheck --workspaces --if-present"
   },

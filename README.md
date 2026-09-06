@@ -6,6 +6,7 @@ A visual memory network organized by place. Elsewhere turns travel photographs i
 
 ```text
 apps/web              Next.js web app and HTTP route handlers
+apps/landing          Scroll-led marketing site on port 3001
 packages/contracts    Shared domain types and Zod request contracts
 packages/sdk          Typed API client for web, React Native, or Expo
 supabase               Database migrations, storage policies, and seed data
@@ -22,6 +23,14 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000). With no environment variables, the app automatically runs as a complete read-only demo.
+
+Run the separate marketing site with:
+
+```bash
+npm run dev:landing
+```
+
+Open [http://localhost:3001](http://localhost:3001). Set `NEXT_PUBLIC_APP_URL` for the landing app when the product is hosted somewhere other than `http://localhost:3000`.
 
 ## Connect Supabase
 
